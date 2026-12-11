@@ -1,7 +1,7 @@
 channel: v1.37
-version: v1.37.3+k0s.0
+version: v1.37.4+k0s.0
 downloadURLs:
 - os: linux
   arch: amd64
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.37.3%2Bk0s.0/k0s-v1.37.3%2Bk0s.0-amd64
-  k0sSha256: 1104c14987757196b9b7966714aa10bed9a6608cdb5b7f8313d5a9ae709c6840
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.37.4%2Bk0s.0/k0s-v1.37.4%2Bk0s.0-amd64
+  k0sSha256: db366ea4f8b0a36e1e55f64d76e5a42f2f33ac4c4e419e9811060ea420121cb4

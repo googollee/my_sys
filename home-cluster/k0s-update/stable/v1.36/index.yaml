@@ -1,7 +1,7 @@
 channel: v1.36
-version: v1.36.7+k0s.0
+version: v1.36.8+k0s.0
 downloadURLs:
 - os: linux
   arch: amd64
-  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.7%2Bk0s.0/k0s-v1.36.7%2Bk0s.0-amd64
-  k0sSha256: b122352302b2f8eb2b2bab54dda501ed163a2e08ea37316dca37d3a564607580
+  k0s: https://github.com/k0sproject/k0s/releases/download/v1.36.8%2Bk0s.0/k0s-v1.36.8%2Bk0s.0-amd64
+  k0sSha256: 041774d77736910f151240ecfb66ddfe0606ddf438f0daecb2f64dd0cc78bbd3
