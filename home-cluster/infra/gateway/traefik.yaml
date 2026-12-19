@@ -205,6 +205,7 @@ spec:
     - ipBlock: {cidr: '192.168.10.2/32'}
     ports:
     - {protocol: 'TCP', port: 6443}
+    - {protocol: 'TCP', port: 8123}
   # traefik 自身（wan-routing）和后端
   - to:
     - namespaceSelector:
