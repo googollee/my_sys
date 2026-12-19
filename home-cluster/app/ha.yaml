@@ -37,7 +37,8 @@ spec:
       labels:
         app: iot
     spec:
-      hostUsers: false
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
       nodeSelector:
         kubernetes.io/hostname: nas
       terminationGracePeriodSeconds: 120
